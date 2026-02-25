@@ -1,0 +1,4 @@
+C:\Users\PC\Desktop\ДЗ №2(Паттерны)\ДЗ №2(Паттерны)\obj\Debug\net8.0\ДЗ №2(Паттерны).GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC\Desktop\ДЗ №2(Паттерны)\ДЗ №2(Паттерны)\obj\Debug\net8.0\ДЗ №2(Паттерны).AssemblyInfoInputs.cache
+C:\Users\PC\Desktop\ДЗ №2(Паттерны)\ДЗ №2(Паттерны)\obj\Debug\net8.0\ДЗ №2(Паттерны).AssemblyInfo.cs
+C:\Users\PC\Desktop\ДЗ №2(Паттерны)\ДЗ №2(Паттерны)\obj\Debug\net8.0\ДЗ №2(Паттерны).csproj.CoreCompileInputs.cache
